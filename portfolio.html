@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Portfolio | Ivaturi Naga Mohith</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:linear-gradient(to right,#eef2f7,#e6ecf5);
+    color:#2b2b2b;
+}
+header{
+    background:linear-gradient(135deg,#1f4e79,#4f8cc9);
+    color:white;
+    text-align:center;
+    padding:60px 20px 50px;
+}
+
+header img{
+    width:150px;
+    height:150px;
+    border-radius:50%;
+    border:5px solid rgba(255,255,255,0.7);
+    object-fit:cover;
+    margin-bottom:18px;
+    box-shadow:0 8px 25px rgba(0,0,0,0.25);
+}
+
+header h1{
+    font-size:32px;
+    margin-bottom:5px;
+}
+
+header p{
+    opacity:0.9;
+}
+nav{
+    position:sticky;
+    top:0;
+    background:white;
+    box-shadow:0 4px 15px rgba(0,0,0,0.08);
+    display:flex;
+    justify-content:center;
+    gap:10px;
+    padding:10px;
+    z-index:100;
+}
+
+nav a{
+    color:#1f4e79;
+    text-decoration:none;
+    padding:10px 18px;
+    border-radius:30px;
+    font-weight:500;
+    transition:0.3s;
+}
+
+nav a:hover{
+    background:#1f4e79;
+    color:white;
+}
+main{
+    max-width:1000px;
+    margin:40px auto;
+    padding:0 18px;
+}
+section{
+    background:rgba(255,255,255,0.75);
+    backdrop-filter:blur(8px);
+    padding:30px;
+    border-radius:16px;
+    margin-bottom:28px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.08);
+    transition:0.3s;
+}
+
+section:hover{
+    transform:translateY(-5px);
+}
+h2{
+    margin-bottom:18px;
+    color:#1f4e79;
+    border-left:5px solid #4f8cc9;
+    padding-left:12px;
+}
+.skills{
+    display:flex;
+    gap:12px;
+    flex-wrap:wrap;
+}
+
+.skills span{
+    background:linear-gradient(135deg,#4f8cc9,#1f4e79);
+    color:white;
+    padding:8px 16px;
+    border-radius:25px;
+    font-size:14px;
+    transition:0.3s;
+}
+
+.skills span:hover{
+    transform:scale(1.08);
+}
+.projects{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.project{
+    flex:1 1 280px;
+    background:white;
+    padding:22px;
+    border-radius:14px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+    transition:0.3s;
+}
+
+.project:hover{
+    transform:translateY(-8px);
+    box-shadow:0 12px 30px rgba(0,0,0,0.15);
+}
+a{
+    color:#1f4e79;
+    text-decoration:none;
+    font-weight:500;
+}
+footer{
+    background:#1f4e79;
+    color:white;
+    text-align:center;
+    padding:18px;
+    margin-top:40px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <img src="babu.jpg" alt="Profile Image">
+    <h1>Ivaturi Naga Mohith</h1>
+    <p>First Year B.Tech Computer Science Student</p>
+    <p>KL University, Aziznagar | 2025 – 2029</p>
+</header>
+
+<nav>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#education">Education</a>
+    <a href="#certifications">Certifications</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<main>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        I am a first year B.Tech Computer Science student at KL University, Aziznagar.
+        I am interested in programming and web development and enjoy creating
+        structured and responsive web pages using HTML and CSS.
+    </p>
+</section>
+
+<section id="skills">
+    <h2>Skills & Languages</h2>
+    <div class="skills">
+        <span>C</span>
+        <span>Java</span>
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>Data Structures</span>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+        <div class="project">
+            <h3>Personal Portfolio Website</h3>
+            <p>Portfolio created using HTML, CSS, and Flexbox.</p>
+        </div>
+        <div class="project">
+            <h3>Student Information Page</h3>
+            <p>Static webpage displaying student details.</p>
+        </div>
+        <div class="project">
+            <h3>Login Form Design</h3>
+            <p>Simple login form layout using HTML and CSS.</p>
+        </div>
+    </div>
+</section>
+
+<section id="education">
+    <h2>Education</h2>
+    <p><strong>B.Tech in Computer Science</strong></p>
+    <p>KL University, Aziznagar</p>
+    <p>2025 – 2029</p>
+</section>
+
+<section id="certifications">
+    <h2>Certifications</h2>
+    <p>Responsive Web Design – FreeCodeCamp</p>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:ivaturinagamohith@gmail.com">ivaturinagamohith@gmail.com</a></p>
+    <p>LinkedIn:
+        <a href="https://www.linkedin.com" target="_blank">
+            <linkedin class="com">
+            <in>
+            <akhil></akhil>
+        </a>
+    </p>
+</section>
+
+</main>
+
+<footer>
+    <p> @2026 Ivaturi Naga Mohith  Portfolio</p>
+</footer>
+
+</body>
+</html>
